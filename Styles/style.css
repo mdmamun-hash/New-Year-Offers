@@ -167,18 +167,133 @@ margin-left: 134px;
     
 }
 
-
-
-
-
-
 a{
     text-decoration: none;
     color: black;
 }
 
+.fourth-sec{
+    width:1126px ;
+    height: 411px;
+    margin: 0 auto 102px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180.00deg, rgba(255, 0, 0, 0.1),rgba(255, 0, 0, 0) 100%);
+    border-radius: 16px;
+}
+.party-fixture{
+font-family: Inter;
+font-size: 27px;
+font-weight: 600;
+line-height: 47px;
+letter-spacing: 0%;
+text-transform: capitalize;
+margin-bottom: 41px;
+}
+
+.a-name{
+    color: rgba(255, 0, 0, 1);
+}
+.a-value{
+    color: rgba(7, 2, 17, 1);
+}
+
+.fourth-sec .party-fixture p{
+    text-align: center;
+}
+
+.sec-join{
+color: rgba(255, 255, 255, 1);
+font-family: Inter;
+font-size: 17px;
+font-weight: 700;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: uppercase;
+padding: 13px 27px ;
+border-radius: 8px;
+background: rgba(255, 0, 0, 1);
+border-style: none;
+}
+
+.fifth-sec{
+    width: 1126px;
+    height: 400px;
+    margin: 0 auto 102px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 1);
+    border-radius:16px ;
+}
+
+.fs-offer{
+color: rgba(255, 0, 0, 1);
+font-family: Inter;
+font-size: 20px;
+font-weight: 500;
+line-height: 100%;
+letter-spacing: 0%;
+margin-bottom: 16px;
+}
+
+.fs-coming-soon{
+color: rgba(7, 2, 17, 1);
+font-family: Merriweather;
+font-size: 35px;
+font-weight: 900;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: capitalize;
+margin-bottom: 22px;
+}
+
+.fs-description{
+width: 335px;
+height: 109px;
+color: rgba(7, 2, 17, 0.6);
+font-family: Inter;
+font-size: 17px;
+font-weight: 400;
+line-height: 27px;
+letter-spacing: 0%;
+}
 
 
 
+._5th-sec-2nd-div{
+    width: 395px;
+    height: 395px;
+    border: 15px solid rgba(255, 0, 0, 1);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
 
+.fs-2024{
+color: rgba(255, 0, 0, 1);
+font-family: Inter;
+font-size: 41px;
+font-weight: 700;
+line-height: 100%;
+letter-spacing: 0%;
+margin-bottom:13px ;
+}
 
+.fs-3rd-describe{
+width:235px ;
+height: 82px;
+color: rgba(7, 2, 17, 0.6);
+font-family: Inter;
+font-size: 17px;
+font-weight: 400;
+line-height: 27px;
+letter-spacing: 0%;
+margin-bottom:36px ;
+}
