@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.landing-page{
+  /* max-width:100%;   */
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  /* font-weight: <weight>; */
+  font-style: normal;
+  font-variation-settings:
+  "wdth" 100;
+}
+
+.hero-sec{
+    width: 1126px;
+    height:512px ;
+    margin: 42px auto 102px auto;
+    border: 2px solid green;
+    border-radius: 15px;
+    background-image: url('../assets/media/Banner_Image.png');
+    background-size: auto;
+    background-repeat: no-repeat;
+    background: linear-gradient(180.00deg, rgba(7, 2, 17, 0.85),rgba(7, 2, 17, 0) 100%);
+    /* border-radius: 16px; */
+    
+    
+}
+
+.banner{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    /*  */
+}
+
+.hero-sec .banner h4{
+color: rgba(255, 255, 255, 1);
+font-family: Merriweather;
+font-size: 27px;
+font-weight: 400;
+line-height: 100%;
+letter-spacing: 0%;
+margin: 151px 0 13px;
+/* text-align: center; */
+}
+
+.hero-sec .banner h1{
+width: 539px;  
+height: 162px;  
+color: rgba(255, 255, 255, 1);
+font-family: Merriweather;
+font-size: 61px;
+font-weight: 900;
+line-height: 81px;
+letter-spacing: 0%;
+text-align:center;
+}
+
+
+
+
+
+
